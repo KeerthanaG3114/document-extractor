@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+
+# Cache files
+__pycache__/
+*.pyc
+
+# Output files
+output.json
+
+# OS files
+.DS_Store
